@@ -1,6 +1,6 @@
 # ESP32 Projects for Beginners 2027
 
-The complete code for the book **ESP32 Projects for Beginners 2027** by Adrian Keswick.
+The complete code for the book **ESP32 Projects for Beginners 2027** by Nathaniel Cole.
 
 ## How to use it
 
@@ -77,4 +77,3 @@ These sketches were checked for code errors but have not yet been run on every b
 | 49 | Plant Watering Reminder | `P49_PlantWateringReminder` |
 | 50 | Room Monitor with Display and Alarm | `P50_RoomMonitorWithDisplayAndAlarm` |
 
-Contact: [CONTACT EMAIL TO BE INSERTED BEFORE PUBLICATION]
